@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo": "Skills Rank",
-    "subtitulo": "67 skills e plugins de IA ranqueados por uso real em produção — com motor Pixel Art 3D em Rust + WebAssembly no navegador.",
+    "subtitulo": "67 skills e plugins de IA testados no dia a dia e ranqueados por uso real, ganho prático e maturidade.",
     "repo": "https://github.com/luizfabritavares-ai/skills-rank",
     "metodologia": "Pontuação ponderada em três eixos reais de produção: Uso diário (45%), Ganho prático de tempo/qualidade (35%) e Maturidade técnica (20%). Tier S ≥ 86 pts, Tier A 75–85 pts, Tier B < 75 pts."
   },

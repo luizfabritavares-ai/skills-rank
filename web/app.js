@@ -149,7 +149,7 @@ function renderScenes(filterKey, extraItem = null) {
   let html = `
     <section class="cena capa" id="topo" data-sprite="clawd" data-seed="7" data-nome="Capa">
       <div class="tx">
-        <p class="px-badge">RUST + WASM + WEBGL · PIXEL ART 3D</p>
+        <p class="px-badge">CURADORIA PRÁTICA · SKILLS &amp; PLUGINS DE IA</p>
         <h1 class="mast">${esc(meta.titulo)}</h1>
         <p class="abre">${esc(meta.subtitulo)}</p>
         <div class="nums">
@@ -209,15 +209,15 @@ function renderScenes(filterKey, extraItem = null) {
   html += `
     <section class="cena fim" data-sprite="starburst" data-seed="19" data-nome="Metodologia">
       <div class="tx">
-        <p class="px-badge">METODOLOGIA &amp; CÓDIGO ABERTO</p>
+        <p class="px-badge">CRITÉRIOS DO RANKING</p>
         <h2>Como o ranking é calculado</h2>
         <p class="lf">${esc(meta.metodologia)}</p>
         <div class="acts">
           <button class="cta" data-ir="0">Voltar ao início</button>
           <button id="fim-abrir-lista">Buscar nas ${stats.total} ferramentas</button>
-          <a href="${esc(meta.repo)}" target="_blank" rel="noopener"><button type="button">Código Rust no GitHub</button></a>
+          <a href="${esc(meta.repo)}" target="_blank" rel="noopener"><button type="button">Ver no GitHub</button></a>
         </div>
-        <p class="como">Compilado em Rust para WebAssembly (<code>pixel3d-wasm</code>) + validador estático anti-vazamento (<code>catalog-gen</code>) publicado automaticamente via GitHub Actions.</p>
+        <p class="como">Ranking aberto e vivo com as skills e plugins que realmente entregam resultado no dia a dia. Quer sugerir uma ferramenta? Abra uma issue ou PR no GitHub.</p>
       </div>
     </section>
   `;
